@@ -19,6 +19,10 @@
     {
       "note": "long title",
       "title": "To call upon the members of Ohio's congressional delegation to uphold the principles of federalism regarding the authority of states to govern electoral processes."
+    },
+    {
+      "note": "long title",
+      "title": "To call upon the members of Ohio's congressional delegation to uphold the principles of federalism regarding the authority of states to govern electoral processes."
     }
   ],
   "other_identifiers": [
@@ -44,6 +48,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House General Government Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House General Government Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-02T00:05:44Z"
       }
     }
   ],
@@ -73,6 +93,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House General Government Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -80,6 +115,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr19",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/",
       "note": ""
     },
     {
@@ -95,7 +134,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-02T00:05:44Z",
     "text_extraction_latest_update": "2026-07-21T21:30:22.857688Z"
   }
 }

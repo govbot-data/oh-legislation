@@ -20,6 +20,10 @@
     {
       "note": "long title",
       "title": "To amend section 3937.26 and to enact section 3937.261 of the Revised Code regarding time frames for insurance policy nonrenewal notifications."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 3937.26 and to enact sections 3937.261 and 3937.262 of the Revised Code regarding time frames for insurance policy nonrenewal notifications."
     }
   ],
   "other_identifiers": [
@@ -205,6 +209,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Insurance Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -235,6 +254,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/",
       "note": ""
     },
     {

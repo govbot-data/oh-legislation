@@ -29,6 +29,10 @@
     {
       "note": "long title",
       "title": "To amend section 718.04 and to enact section 718.041 of the Revised Code to require voter approval to reduce or repeal a municipal income tax reciprocity credit, to allow a voter initiative to enact or increase such a credit, and to require the Department of Taxation to conduct a study of municipal income taxation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 718.04 and to enact section 718.041 of the Revised Code to require voter approval to reduce or repeal a municipal income tax reciprocity credit, to allow a voter initiative to enact or increase such a credit, and to require the Department of Taxation to conduct a study of municipal income taxation."
     }
   ],
   "other_identifiers": [
@@ -123,6 +127,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Ways and Means Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Ways and Means Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-02T00:05:44Z"
       }
     }
   ],
@@ -334,9 +354,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Ways and Means Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29183",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -443,6 +489,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -453,7 +503,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-02T00:05:44Z",
     "text_extraction_latest_update": "2026-07-21T22:02:59.269332Z"
   }
 }

@@ -19,6 +19,10 @@
     {
       "note": "long title",
       "title": "To enact section 5.621 of the Revised Code to designate \"Fathers Walk Week.\""
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 5.621 of the Revised Code to designate \"Fathers Walk Week.\""
     }
   ],
   "other_identifiers": [
@@ -164,6 +168,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Children and Human Services Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb496/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb496/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -172,6 +191,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26859",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29180",
           "media_type": "application/pdf"
         }
       ],
@@ -194,6 +224,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb496",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb496/",
       "note": ""
     },
     {

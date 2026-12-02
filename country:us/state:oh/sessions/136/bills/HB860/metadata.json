@@ -19,6 +19,10 @@
     {
       "note": "long title",
       "title": "To enact section 5.035 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 5.035 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio."
     }
   ],
   "other_identifiers": [
@@ -100,6 +104,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House General Government Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -108,6 +127,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=28207",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29181",
           "media_type": "application/pdf"
         }
       ],
@@ -130,6 +160,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb860",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/",
       "note": ""
     },
     {
