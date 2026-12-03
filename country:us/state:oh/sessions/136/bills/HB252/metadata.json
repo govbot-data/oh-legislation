@@ -28,6 +28,14 @@
     {
       "note": "long title",
       "title": "To amend sections 2901.01, 2911.11, 2911.12, and 2923.132 of the Revised Code to modify the offenses of burglary, aggravated burglary, and trespass in a habitation when a person is present or likely to be present."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2911.11 and 2911.12 of the Revised Code to modify the offenses of burglary, aggravated burglary, and trespass in a habitation when a person is present or likely to be present."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2911.11 and 2911.12 of the Revised Code to modify the offenses of burglary, aggravated burglary, and trespass in a habitation when a person is present or likely to be present."
     }
   ],
   "other_identifiers": [
@@ -122,6 +130,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -349,9 +385,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29252",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -379,6 +456,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25323",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29299",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29237",
           "media_type": "application/pdf"
         }
       ],
@@ -430,6 +529,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29243",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
         {
@@ -458,6 +568,14 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -468,7 +586,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T21:35:45.269778Z"
   }
 }

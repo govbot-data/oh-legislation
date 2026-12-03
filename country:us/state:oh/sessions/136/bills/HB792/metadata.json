@@ -105,6 +105,24 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:08:54Z"
       }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Financial Institutions, Insurance and Technology Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Financial Institutions, Insurance and Technology Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
     }
   ],
   "sponsorships": [
@@ -268,7 +286,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:54Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-11-27T20:12:05.681569Z"
   }
 }

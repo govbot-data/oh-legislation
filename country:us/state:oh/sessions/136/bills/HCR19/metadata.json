@@ -23,6 +23,10 @@
     {
       "note": "long title",
       "title": "To call upon the members of Ohio's congressional delegation to uphold the principles of federalism regarding the authority of states to govern electoral processes."
+    },
+    {
+      "note": "long title",
+      "title": "To call upon the members of Ohio's congressional delegation to uphold the principles of federalism regarding the authority of states to govern electoral processes."
     }
   ],
   "other_identifiers": [
@@ -108,6 +112,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Adopted by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/02_AH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/02_AH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -115,6 +134,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr19",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr19/",
       "note": ""
     },
     {

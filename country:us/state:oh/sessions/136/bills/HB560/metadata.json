@@ -26,6 +26,14 @@
     {
       "note": "long title",
       "title": "To enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, and 5101.703 of the Revised Code to prevent financial exploitation and fraud against vulnerable adults and to name this act the Protect Our Parents Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, and 5101.703 of the Revised Code to prevent financial exploitation and to name this act the Protect Our Parents Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, and 5101.703 of the Revised Code to prevent financial exploitation and to name this act the Protect Our Parents Act."
     }
   ],
   "other_identifiers": [
@@ -99,9 +107,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Financial Institutions Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29262",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
@@ -114,8 +163,34 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29302",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29251",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Pending in House Committee",
       "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29239",
+          "media_type": "application/pdf"
+        },
         {
           "url": "https://www.legislature.ohio.gov//download?key=28123",
           "media_type": "application/pdf"
@@ -134,12 +209,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Sub Bill Comparative Synopsis",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29245",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb560",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb560/",
       "note": ""
     },
     {

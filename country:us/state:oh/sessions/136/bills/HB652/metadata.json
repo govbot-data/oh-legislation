@@ -24,6 +24,10 @@
     {
       "note": "long title",
       "title": "To amend section 3937.26 and to enact sections 3937.261 and 3937.262 of the Revised Code regarding time frames for insurance policy nonrenewal notifications."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 3937.26 and to enact sections 3937.261 and 3937.262 of the Revised Code regarding time frames for insurance policy nonrenewal notifications."
     }
   ],
   "other_identifiers": [
@@ -60,6 +64,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Insurance Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Insurance Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:26:00Z"
       }
     }
   ],
@@ -224,14 +244,51 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29274",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27381",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29229",
           "media_type": "application/pdf"
         }
       ],
@@ -263,6 +320,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb652/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -273,7 +334,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-03T05:26:00Z",
     "text_extraction_latest_update": "2026-07-21T22:03:33.769042Z"
   }
 }

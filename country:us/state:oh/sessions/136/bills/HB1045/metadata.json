@@ -1,7 +1,7 @@
 {
   "legislative_session": "136",
   "identifier": "HB 1045",
-  "title": "No title provided",
+  "title": "Designate Jeremiah Smith Day",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -26,7 +26,20 @@
       "identifier": "ocd-bill-oh-136-hb1045"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Introduced",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Tim Barhorst",
@@ -83,6 +96,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-02T00:06:55.395700Z"
+    "text_extraction_latest_update": "2026-12-02T00:06:55.395700Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z"
   }
 }

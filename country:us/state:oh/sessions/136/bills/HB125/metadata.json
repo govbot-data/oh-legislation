@@ -28,6 +28,22 @@
     {
       "note": "long title",
       "title": "To enact section 3321.044 of the Revised Code regarding attendance at school during participation in district-approved activities."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3310.41, 3310.51, 3310.52, 3310.53, 3310.58, 3310.62, 3319.265, 3327.02, and 5104.291 and to enact sections 3314.30 and 3321.044 of the Revised Code regarding attendance at school during participation in 4-H or FFA activities or programs, regarding alternative resident educator licenses, qualification for a Jon Peterson Special Needs Scholarship, payment in lieu of transportation awards, individualized education programs for recipients of the Scholarship or Jon Peterson Special Needs Scholarship, to establish the Expanded Grade Level Intervention Pilot Program, and to revise the law governing Step Up to Quality ratings."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3310.41, 3310.51, 3310.52, 3310.53, 3310.58, 3310.62, 3319.265, 3327.02, and 5104.291 and to enact sections 3314.30 and 3321.044 of the Revised Code regarding attendance at school during participation in 4-H or FFA activities or programs, regarding alternative resident educator licenses, qualification for a Jon Peterson Special Needs Scholarship, payment in lieu of transportation awards, individualized education programs for recipients of the Scholarship or Jon Peterson Special Needs Scholarship, to establish the Expanded Grade Level Intervention Pilot Program, and to revise the law governing Step Up to Quality ratings."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3310.41, 3310.51, 3310.52, 3310.53, 3310.58, 3310.62, 3319.265, 3327.02, and 5104.291 and to enact sections 3314.30 and 3321.044 of the Revised Code regarding attendance at school during participation in 4-H or FFA activities or programs, regarding alternative resident educator licenses, qualification for a Jon Peterson Special Needs Scholarship, payment in lieu of transportation awards, individualized education programs for recipients of the Scholarship or Jon Peterson Special Needs Scholarship, to establish the Expanded Grade Level Intervention Pilot Program, and to revise the law governing Step Up to Quality ratings."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3310.41, 3310.51, 3310.52, 3310.53, 3310.58, 3310.62, 3319.265, 3327.02, and 5104.291 and to enact sections 3314.30 and 3321.044 of the Revised Code regarding attendance at school during participation in 4-H or FFA activities or programs, regarding alternative resident educator licenses, qualification for a Jon Peterson Special Needs Scholarship, payment in lieu of transportation awards, individualized education programs for recipients of the Scholarship or Jon Peterson Special Needs Scholarship, to establish the Expanded Grade Level Intervention Pilot Program, and to revise the law governing Step Up to Quality ratings."
     }
   ],
   "other_identifiers": [
@@ -122,6 +138,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Education Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Education Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Passed - Amended",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -549,9 +593,80 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Education Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/05_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/05_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/06_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29261",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -579,6 +694,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24744",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29295",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29212",
           "media_type": "application/pdf"
         }
       ],
@@ -628,12 +765,39 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29225",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb125",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/",
       "note": ""
     },
     {
@@ -657,7 +821,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T19:41:27.175621Z"
   }
 }

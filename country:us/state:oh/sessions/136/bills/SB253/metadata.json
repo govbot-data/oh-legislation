@@ -368,6 +368,17 @@
   ],
   "documents": [
     {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29265",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Analysis: As Passed By Senate",
       "links": [
         {
@@ -401,6 +412,17 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29233",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By Senate",
       "links": [
         {
@@ -427,6 +449,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25893",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29270",
           "media_type": "application/pdf"
         }
       ],

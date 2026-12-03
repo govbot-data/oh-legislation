@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1901.021, 1901.14, 1901.22, 1907.20, 2111.011, 2307.23, 2317.02, 2317.021, 2939.03, 2939.06, 2943.02, 2945.51, 2945.52, 2945.53, and 2945.54 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.42, 2939.02, 2939.20, 2941.021, 2943.04, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, and 2945.50 of the Revised Code relative to courts and court procedures."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.02, 153.12, 1901.021, 1901.14, 1901.22, 1907.20, 2111.011, 2305.01, 2307.23, 2317.02, 2317.021, 2501.02, 2505.02, 2721.09, 2727.02, 2727.03, 2727.11, 2743.03, 2939.03, 2939.06, 2943.02, 2945.51, 2945.52, 2945.53, 2945.54, and 3335.03 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.42, 2939.02, 2939.20, 2941.021, 2943.04, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, and 2945.50 of the Revised Code relative to courts and court procedures, regarding clients of the Attorney General, and to provide that certain court orders are only enforceable against the parties to the case."
     }
   ],
   "other_identifiers": [
@@ -122,6 +126,32 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Informally passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -341,9 +371,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb260/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb260/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29266",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -371,6 +427,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25573",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29222",
           "media_type": "application/pdf"
         }
       ],
@@ -409,12 +476,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29278",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb260",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb260/",
       "note": ""
     },
     {
@@ -438,7 +520,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T20:10:25.537538Z"
   }
 }

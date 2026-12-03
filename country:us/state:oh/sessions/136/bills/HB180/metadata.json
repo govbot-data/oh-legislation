@@ -20,6 +20,14 @@
     {
       "note": "long title",
       "title": "To enact section 3501.281 of the Revised Code to prohibit adverse employment actions against employees who are absent from work while serving as, or training to be, precinct election officials."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 718.01, 3501.11, 3501.22, 3501.28, and 5747.01; to enact section 3501.281; and to repeal section 3501.36 of the Revised Code to modify the law governing the employment of precinct election officials."
     }
   ],
   "other_identifiers": [
@@ -149,14 +157,66 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Commerce and Labor Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29271",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25159",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29256",
           "media_type": "application/pdf"
         }
       ],
@@ -201,6 +261,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb180/",
       "note": ""
     },
     {

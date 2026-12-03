@@ -28,6 +28,14 @@
     {
       "note": "long title",
       "title": "To amend sections 3301.0718, 3302.07, 3314.03, 3326.11, and 3328.24 and to enact section 3313.6034 of the Revised Code to enact the Baby Olivia Act to require human growth and development instruction in public schools."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3301.0718, 3301.0732, 3302.07, 3313.60, 3313.6024, 3314.03, and 3326.11 and to enact sections 3301.0722, 3301.165, 3313.6035, 3313.6036, 3314.0311, and 3326.092 of the Revised Code to enact the Baby Olivia Act to require human growth and development instruction in public schools and to require instruction for students on the harmful effects of substance abuse."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3301.0718, 3301.0732, 3302.07, 3313.60, 3313.6024, 3314.03, and 3326.11 and to enact sections 3301.0722, 3301.165, 3313.6035, 3313.6036, 3314.0311, and 3326.092 of the Revised Code to enact the Baby Olivia Act to require human growth and development instruction in public schools and to require instruction for students on the harmful effects of substance abuse."
     }
   ],
   "other_identifiers": [
@@ -122,6 +130,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Education Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Education Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -453,9 +489,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Education Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29205",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -483,6 +560,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25998",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29290",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29264",
           "media_type": "application/pdf"
         }
       ],
@@ -534,6 +633,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29208",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
         {
@@ -562,6 +672,14 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -572,7 +690,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T20:41:49.121474Z"
   }
 }

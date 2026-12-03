@@ -27,6 +27,10 @@
     {
       "note": "long title",
       "title": "To amend sections 311.30, 505.541, 509.04, 3501.29, 3781.111, 4503.038, 4503.10, 4503.12, 4503.41, 4503.44, 4511.69, 4517.12, 4521.01, 4521.02, 4731.481, and 4734.161 and to enact sections 4503.441, 4503.442, 4503.443, 4503.444, 4503.445, 4503.446, 4503.447, 4503.448, 4511.691, 4511.692, 4511.693, 4511.694, 4511.695, 4511.696, 4511.697, 4511.698, and 4511.699 of the Revised Code to make changes to the laws governing accessible parking."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 311.30, 505.541, 509.04, 737.051, 737.161, 3501.29, 3781.111, 4503.038, 4503.10, 4503.12, 4503.41, 4503.44, 4511.69, 4517.12, 4521.01, 4521.02, 4731.481, and 4734.161 and to enact sections 4503.441, 4503.442, 4503.443, 4503.444, 4503.445, 4503.446, 4503.447, 4503.448, 4511.691, 4511.692, 4511.693, 4511.694, 4511.695, 4511.696, 4511.697, 4511.698, and 4511.699 of the Revised Code to make changes to the laws governing accessible parking."
     }
   ],
   "other_identifiers": [
@@ -92,14 +96,51 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Children and Human Services Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb712/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb712/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29204",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27235",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29195",
           "media_type": "application/pdf"
         }
       ],
@@ -155,6 +196,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb712",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb712/",
       "note": ""
     },
     {

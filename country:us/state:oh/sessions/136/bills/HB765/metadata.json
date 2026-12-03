@@ -21,6 +21,14 @@
     {
       "note": "long title",
       "title": "To amend sections 175.17, 5725.37, 5726.60, 5729.20, and 5747.84 of the Revised Code to modify the affordable single-family home credit."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 175.17, 5725.37, 5726.60, 5729.20, and 5747.84 of the Revised Code to modify the affordable single-family home credit."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 175.17, 5725.37, 5726.60, 5729.20, and 5747.84 of the Revised Code to modify the affordable single-family home credit."
     }
   ],
   "other_identifiers": [
@@ -94,14 +102,66 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Development Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29257",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27857",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29240",
           "media_type": "application/pdf"
         }
       ],
@@ -135,6 +195,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb765",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb765/",
       "note": ""
     },
     {

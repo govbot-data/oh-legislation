@@ -20,6 +20,14 @@
     {
       "note": "long title",
       "title": "To amend sections 3313.602, 3314.03, 3326.11, and 3328.24 and to enact section 3313.6031 of the Revised Code to enact The Pledge of Allegiance Act to require the Pledge of Allegiance in schools."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3313.602, 3314.03, and 3326.11 and to enact section 3313.6035 of the Revised Code to enact The Pledge of Allegiance Act to require the Pledge of Allegiance in schools."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3313.602, 3314.03, and 3326.11 and to enact section 3313.6035 of the Revised Code to enact The Pledge of Allegiance Act to require the Pledge of Allegiance in schools."
     }
   ],
   "other_identifiers": [
@@ -229,14 +237,77 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Education Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29202",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24749",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29293",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29215",
           "media_type": "application/pdf"
         }
       ],
@@ -259,6 +330,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb117",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb117/",
       "note": ""
     },
     {

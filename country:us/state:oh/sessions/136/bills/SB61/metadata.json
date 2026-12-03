@@ -28,6 +28,18 @@
     {
       "note": "long title",
       "title": "To amend sections 1901.021, 1901.14, 1901.22, 1901.31, 1907.20, 2111.011, 2307.23, 2317.02, 2317.021, 2317.41, 2317.422, 2939.03, 2939.06, 2941.61, 2943.02, 2945.51, 2945.52, 2945.53, and 2945.54 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.40, 2317.42, 2939.02, 2939.20, 2941.021, 2943.03, 2943.04, 2945.12, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, 2945.45, and 2945.50 of the Revised Code relative to courts and court procedures."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.02, 153.12, 1901.021, 1901.14, 1901.22, 1901.31, 1907.20, 2111.011, 2305.01, 2307.23, 2317.02, 2317.021, 2317.41, 2317.422, 2501.02, 2505.02, 2721.09, 2727.02, 2727.03, 2727.11, 2743.03, 2939.03, 2939.06, 2941.61, 2943.02, 2945.51, 2945.52, 2945.53, 2945.54, and 3335.03 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.40, 2317.42, 2939.02, 2939.20, 2941.021, 2943.03, 2943.04, 2945.12, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, 2945.45, and 2945.50 of the Revised Code regarding courts and court procedures and clients of the Attorney General."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.02, 153.12, 1901.021, 1901.14, 1901.22, 1901.31, 1907.20, 2111.011, 2305.01, 2307.23, 2317.02, 2317.021, 2317.41, 2317.422, 2501.02, 2505.02, 2721.09, 2727.02, 2727.03, 2727.11, 2743.03, 2939.03, 2939.06, 2941.61, 2943.02, 2945.51, 2945.52, 2945.53, 2945.54, and 3335.03 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.40, 2317.42, 2939.02, 2939.20, 2941.021, 2943.03, 2943.04, 2945.12, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, 2945.45, and 2945.50 of the Revised Code regarding courts and court procedures and clients of the Attorney General."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.02, 153.12, 1901.021, 1901.14, 1901.22, 1901.31, 1907.20, 2111.011, 2305.01, 2307.23, 2317.02, 2317.021, 2317.41, 2317.422, 2501.02, 2505.02, 2721.09, 2727.02, 2727.03, 2727.11, 2743.03, 2939.03, 2939.06, 2941.61, 2943.02, 2945.51, 2945.52, 2945.53, 2945.54, and 3335.03 and to repeal sections 1901.16, 1901.41, 1907.21, 1907.231, 2101.12, 2101.121, 2101.14, 2101.141, 2301.141, 2317.03, 2317.40, 2317.42, 2939.02, 2939.20, 2941.021, 2943.03, 2943.04, 2945.12, 2945.30, 2945.31, 2945.33, 2945.34, 2945.41, 2945.45, and 2945.50 of the Revised Code regarding courts and court procedures and clients of the Attorney General."
     }
   ],
   "other_identifiers": [
@@ -122,6 +134,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -293,9 +317,65 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Concurred by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/05_CS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/05_CS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29247",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -323,6 +403,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24520",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29284",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29244",
           "media_type": "application/pdf"
         }
       ],
@@ -361,12 +463,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29279",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb61",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb61/",
       "note": ""
     },
     {
@@ -390,7 +515,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:19Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T21:16:26.732801Z"
   }
 }

@@ -33,6 +33,14 @@
     {
       "note": "long title",
       "title": "To amend sections 109.77 and 737.15 and to enact sections 505.496 and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
     }
   ],
   "other_identifiers": [
@@ -128,6 +136,34 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
       }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Armed Services, Veterans Affairs and Public Safety Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Armed Services, Veterans Affairs and Public Safety Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:26:00Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:26:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -186,9 +222,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/05_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/05_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29267",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -216,6 +293,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27967",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29297",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29221",
           "media_type": "application/pdf"
         }
       ],
@@ -256,6 +355,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29248",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Occupational Regulation Report",
       "links": [
         {
@@ -284,6 +394,14 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -294,7 +412,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-03T05:26:00Z",
     "text_extraction_latest_update": "2026-10-01T11:47:51.310491Z"
   }
 }

@@ -38,6 +38,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3781.06, 3781.061, and 5713.30 of the Revised Code relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3781.06, 3781.061, and 5713.30 of the Revised Code relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
     }
   ],
   "other_identifiers": [
@@ -278,6 +282,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Re-Referred by the House Rules and Reference Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/04_RCH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/04_RCH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -374,6 +393,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb120",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/",
       "note": ""
     },
     {

@@ -31,6 +31,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4781.40, 5301.072, 5311.191, and 5321.131 of the Revised Code  to prohibit manufactured home park operators, condominium associations, neighborhood associations, and landlords from restricting the display of the thin blue line flag and to name this act the Chief Steven DiSario Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4781.40, 5301.072, 5311.191, and 5321.131 of the Revised Code  to prohibit manufactured home park operators, condominium associations, neighborhood associations, and landlords from restricting the display of the thin blue line flag and to name this act the Chief Steven DiSario Act."
     }
   ],
   "other_identifiers": [
@@ -223,6 +227,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -264,6 +283,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25550",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29286",
           "media_type": "application/pdf"
         }
       ],
@@ -330,6 +360,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb202",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/",
       "note": ""
     },
     {

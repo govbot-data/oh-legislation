@@ -28,6 +28,14 @@
     {
       "note": "long title",
       "title": "To amend sections 3313.603, 3313.6020, 3313.617, 3314.03, 3317.014, 3326.11, and 3328.24; to enact sections 3301.0733, 3301.14, 3301.141, 3301.142, 3313.6034, and 3313.6115; and to repeal section 3313.607 of the Revised Code regarding the Education and Workforce Return on Investment Initiative, a middle school career exploration course requirement, and student career and academic plans."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3313.603, 3313.6020, 3313.617, 3314.03, 3317.014, and 3326.11; to enact sections 3301.0735, 3301.14, 3301.141, 3301.142, 3313.6035, 3313.6115, 3313.907, and 3317.166; and to repeal section 3313.607 of the Revised Code regarding the Education and Workforce Return on Investment Initiative, a middle school career exploration course requirement, student career and academic plans, and JROTC or NDCC programs as career-technical education programs."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3313.603, 3313.6020, 3313.617, 3314.03, 3317.014, and 3326.11; to enact sections 3301.0735, 3301.14, 3301.141, 3301.142, 3313.6035, 3313.6115, 3313.907, and 3317.166; and to repeal section 3313.607 of the Revised Code regarding the Education and Workforce Return on Investment Initiative, a middle school career exploration course requirement, student career and academic plans, and JROTC or NDCC programs as career-technical education programs."
     }
   ],
   "other_identifiers": [
@@ -122,6 +130,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -221,9 +241,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Education Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29206",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -251,6 +312,39 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27009",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29301",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29216",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Pending in House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29200",
           "media_type": "application/pdf"
         }
       ],
@@ -300,12 +394,42 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29209",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Additional Documents: Sub Bill Comparative Synopsis",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29201",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb328",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/",
       "note": ""
     },
     {
@@ -329,7 +453,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T20:03:20.167347Z"
   }
 }

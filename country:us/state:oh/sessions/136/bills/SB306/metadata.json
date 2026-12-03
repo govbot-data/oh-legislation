@@ -45,6 +45,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1345.02, 3901.046, 3902.02, 3905.01, 3906.01, 3906.08, 3907.14, 3925.08, 3964.03, 3964.194, 4509.70, 4513.70, and 4513.71 and to enact sections 1345.82, 3905.0612, 3966.01, 3966.02, 3966.03, 3966.04, 3966.05, 3966.06, 3966.07, 3966.08, 3966.09, 3966.10, 3966.11, and 3966.12 of the Revised Code regarding changes to Ohio insurance laws and certain towed vehicles and repair shop activities, and regarding paid family leave insurance."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1345.02, 3901.046, 3902.02, 3905.01, 3906.01, 3906.08, 3907.14, 3925.08, 3964.03, 3964.194, 4509.70, 4513.70, and 4513.71 and to enact sections 1345.82, 3905.0612, 3966.01, 3966.02, 3966.03, 3966.04, 3966.05, 3966.06, 3966.07, 3966.08, 3966.09, 3966.10, 3966.11, and 3966.12 of the Revised Code regarding changes to Ohio insurance laws and certain towed vehicles and repair shop activities, and regarding paid family leave insurance."
     }
   ],
   "other_identifiers": [
@@ -197,6 +201,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-02T00:05:44Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:26:00Z"
       }
     }
   ],
@@ -358,9 +374,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/06_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/06_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Re-reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29275",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Re-referred By House Committee",
       "links": [
@@ -410,6 +452,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26440",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29288",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Re-reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29198",
           "media_type": "application/pdf"
         }
       ],
@@ -494,6 +558,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of HouseCommittee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29289",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Synopsis of House Committee Amendments",
       "links": [
         {
@@ -545,6 +620,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -555,7 +634,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-02T00:05:44Z",
+    "logs_latest_update": "2026-12-03T05:26:00Z",
     "text_extraction_latest_update": "2026-12-02T00:06:50.210291Z"
   }
 }

@@ -20,6 +20,14 @@
     {
       "note": "long title",
       "title": "To amend sections 1315.05 and 1315.18 and to enact sections 1349.57, 1349.571, 1349.572, 1349.573, 1349.574, 1349.575, 1349.576, 1349.577, 1349.578, 1349.579, 1349.5710, 1349.5711, and 1349.5712 of the Revised Code to establish regulations for digital asset kiosks and require they be registered as money transmitters."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1181.05, 1181.21, 1315.01, 1315.02, 1315.05, 1315.081, 1315.11, 1315.121, 1315.122, 1315.14, 1315.141, 1315.151, 1315.161, 1315.18, 1315.21, 1315.22, 1315.23, 1315.24, 1315.26, 1315.27, 1315.28, 1315.30, 1315.51, 1315.99, 1321.21, 1321.37, 1321.631, and 3772.23; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 1315.21 (1315.56), 1315.22 (1315.57), 1315.23 (1315.58), 1315.24 (1315.59), 1315.25 (1315.60), 1315.26 (1315.61), 1315.27 (1315.62), 1315.28 (1315.63), and 1315.30 (1315.64); and to enact sections 1315.21, 1315.22, 1315.23, 1315.24, 1315.25, 1315.26, 1315.27, 1315.28, 1315.29, 1315.30, 1315.31, 1315.32, and 1315.33 of the Revised Code to establish regulations for digital asset kiosks and require they be registered as money transmitters and to name this act the Ending Losses and Deception in Electronic Resources (ELDER) Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1181.05, 1181.21, 1315.01, 1315.02, 1315.05, 1315.081, 1315.11, 1315.121, 1315.122, 1315.14, 1315.141, 1315.151, 1315.161, 1315.18, 1315.21, 1315.22, 1315.23, 1315.24, 1315.26, 1315.27, 1315.28, 1315.30, 1315.51, 1315.99, 1321.21, 1321.37, 1321.631, and 3772.23; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 1315.21 (1315.56), 1315.22 (1315.57), 1315.23 (1315.58), 1315.24 (1315.59), 1315.25 (1315.60), 1315.26 (1315.61), 1315.27 (1315.62), 1315.28 (1315.63), and 1315.30 (1315.64); and to enact sections 1315.21, 1315.22, 1315.23, 1315.24, 1315.25, 1315.26, 1315.27, 1315.28, 1315.29, 1315.30, 1315.31, 1315.32, and 1315.33 of the Revised Code to establish regulations for digital asset kiosks and require they be registered as money transmitters and to name this act the Ending Losses and Deception in Electronic Resources (ELDER) Act."
     }
   ],
   "other_identifiers": [
@@ -109,14 +117,77 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Financial Institutions Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29273",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27458",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29303",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29263",
           "media_type": "application/pdf"
         }
       ],
@@ -150,6 +221,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb648",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/",
       "note": ""
     },
     {

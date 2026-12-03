@@ -24,6 +24,14 @@
     {
       "note": "long title",
       "title": "To amend sections 2101.16, 2101.162, 2111.03, 2111.121, 2111.51, and 2113.031 and to enact section 3109.044 of the Revised Code to enact the Parker Kahle Act regarding guardianship of an adult child with a disability and the allocation of parental rights and responsibilities."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2101.16, 2101.162, 2111.03, 2111.121, 2111.51, and 2113.031 and to enact section 3109.044 of the Revised Code to enact the Parker Kahle Act regarding guardianship of an adult child with a disability and the allocation of parental rights and responsibilities."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2101.16, 2101.162, 2111.03, 2111.121, 2111.51, and 2113.031 and to enact section 3109.044 of the Revised Code to enact the Parker Kahle Act regarding guardianship of an adult child with a disability and the allocation of parental rights and responsibilities."
     }
   ],
   "other_identifiers": [
@@ -185,14 +193,77 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29238",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27570",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29305",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29242",
           "media_type": "application/pdf"
         }
       ],
@@ -215,6 +286,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb686",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb686/",
       "note": ""
     },
     {

@@ -28,6 +28,18 @@
     {
       "note": "long title",
       "title": "To amend section 4929.02 and to enact sections 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, and 4929.59 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4905.23 and 4929.02 and to enact sections 4905.231, 4905.24, 4905.25, 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, 4929.59, and 4929.60 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers and regarding settlements to close base load electric generating facilities located in Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4905.23 and 4929.02 and to enact sections 4905.231, 4905.24, 4905.25, 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, 4929.59, and 4929.60 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers and regarding settlements to close base load electric generating facilities located in Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4905.23 and 4929.02 and to enact sections 4905.231, 4905.24, 4905.25, 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, 4929.59, and 4929.60 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers and regarding settlements to close base load electric generating facilities located in Ohio."
     }
   ],
   "other_identifiers": [
@@ -122,6 +134,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -269,9 +293,65 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Energy Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Concurred by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/05_CS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/05_CS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29276",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -299,6 +379,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24968",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29296",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29280",
           "media_type": "application/pdf"
         }
       ],
@@ -337,12 +439,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29281",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb151",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/",
       "note": ""
     },
     {
@@ -366,7 +491,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:20Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T21:16:57.124410Z"
   }
 }

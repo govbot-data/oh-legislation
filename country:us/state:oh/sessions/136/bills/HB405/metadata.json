@@ -105,6 +105,24 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
       }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:26:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -246,7 +264,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-03T05:26:00Z",
     "text_extraction_latest_update": "2026-11-27T20:12:19.331772Z"
   }
 }

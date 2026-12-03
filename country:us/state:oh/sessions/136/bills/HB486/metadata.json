@@ -29,6 +29,14 @@
     {
       "note": "long title",
       "title": "To amend sections 3314.03, 3326.11, and 3328.24 and to enact sections 3320.09, 3320.10, and 3320.11 of the Revised Code to enact the Charlie Kirk American Heritage Act to permit teachers in public schools and state institutions of higher education to provide instruction on the influence of Judeo-Christian values on history and culture."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3314.03 and 3326.11 and to enact sections 5.64, 3313.802, 3320.09, 3320.10, and 3320.11 of the Revised Code to enact the Charlie Kirk American Heritage Act to permit teachers in public schools and state institutions of higher education to provide instruction on the influence of Judeo-Christian values on history and culture, regarding the display of certain historical documents in public schools, and to designate October 14 as Charlie Kirk Memorial Day."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3314.03 and 3326.11 and to enact sections 5.64, 3313.802, 3320.09, 3320.10, and 3320.11 of the Revised Code to enact the Charlie Kirk American Heritage Act to permit teachers in public schools and state institutions of higher education to provide instruction on the influence of Judeo-Christian values on history and culture, regarding the display of certain historical documents in public schools, and to designate October 14 as Charlie Kirk Memorial Day."
     }
   ],
   "other_identifiers": [
@@ -123,6 +131,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Education Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Education Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     }
   ],
@@ -462,9 +498,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Education Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29196",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -492,6 +569,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25988",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29287",
           "media_type": "application/pdf"
         }
       ],
@@ -541,12 +629,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29211",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/",
       "note": ""
     },
     {
@@ -570,7 +677,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-03T05:25:59Z",
     "text_extraction_latest_update": "2026-07-21T19:48:45.443652Z"
   }
 }

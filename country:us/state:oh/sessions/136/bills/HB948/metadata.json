@@ -21,6 +21,14 @@
     {
       "note": "long title",
       "title": "To amend sections 4507.11, 4508.02, and 4511.522 of the Revised Code regarding electric bicycle operation, education, and traffic safety."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4501.01, 4507.11, 4508.02, 4511.01, 4511.522, and 4519.01 of the Revised Code regarding the operation, education, and traffic safety of electric bicycles and other electric vehicles."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4501.01, 4507.11, 4508.02, 4511.01, 4511.522, and 4519.01 of the Revised Code regarding the operation, education, and traffic safety of electric bicycles and other electric vehicles."
     }
   ],
   "other_identifiers": [
@@ -94,14 +102,66 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Transportation Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/02_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/02_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29255",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=28399",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29306",
           "media_type": "application/pdf"
         }
       ],
@@ -135,6 +195,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb948",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/",
       "note": ""
     },
     {
