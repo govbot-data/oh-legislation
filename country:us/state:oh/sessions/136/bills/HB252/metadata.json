@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2911.11 and 2911.12 of the Revised Code to modify the offenses of burglary, aggravated burglary, and trespass in a habitation when a person is present or likely to be present."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2911.11 and 2911.12 of the Revised Code to modify the offenses of burglary, aggravated burglary, and trespass in a habitation when a person is present or likely to be present."
     }
   ],
   "other_identifiers": [
@@ -158,6 +162,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -415,6 +431,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -576,6 +607,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb252/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -586,7 +621,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:25:59Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:27:41.997138Z"
   }
 }

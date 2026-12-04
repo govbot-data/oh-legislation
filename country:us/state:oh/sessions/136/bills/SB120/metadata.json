@@ -153,6 +153,22 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
       }
+    },
+    {
+      "description": "Reported - Re-referred to Finance",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Rules and Reference Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Rules and Reference Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -424,7 +440,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-11-27T20:13:47.153966Z"
   }
 }

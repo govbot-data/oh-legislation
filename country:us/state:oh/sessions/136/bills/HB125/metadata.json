@@ -141,6 +141,18 @@
       }
     },
     {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
       "description": "Reported - Substitute",
       "date": "2026-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -166,6 +178,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -701,6 +725,17 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29323",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By Senate",
       "links": [
         {
@@ -821,7 +856,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:25:59Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:28:49.635115Z"
   }
 }

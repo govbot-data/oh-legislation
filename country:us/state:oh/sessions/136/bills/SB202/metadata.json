@@ -146,6 +146,18 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -290,6 +302,17 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29314",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By House",
       "links": [
         {
@@ -391,7 +414,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-04T06:47:27Z",
     "text_extraction_latest_update": "2026-11-27T20:13:54.349606Z"
   }
 }

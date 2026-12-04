@@ -49,6 +49,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1345.02, 3901.046, 3902.02, 3905.01, 3906.01, 3906.08, 3907.14, 3925.08, 3964.03, 3964.194, 4509.70, 4513.70, and 4513.71 and to enact sections 1345.82, 3905.0612, 3966.01, 3966.02, 3966.03, 3966.04, 3966.05, 3966.06, 3966.07, 3966.08, 3966.09, 3966.10, 3966.11, and 3966.12 of the Revised Code regarding changes to Ohio insurance laws and certain towed vehicles and repair shop activities, and regarding paid family leave insurance."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1345.02, 3901.046, 3902.02, 3905.01, 3906.01, 3906.08, 3907.14, 3925.08, 3964.03, 3964.194, 4509.70, 4513.70, and 4513.71 and to enact sections 1345.82, 3905.0612, 3966.01, 3966.02, 3966.03, 3966.04, 3966.05, 3966.06, 3966.07, 3966.08, 3966.09, 3966.10, 3966.11, and 3966.12 of the Revised Code regarding changes to Ohio insurance laws and certain towed vehicles and repair shop activities, and regarding paid family leave insurance."
     }
   ],
   "other_identifiers": [
@@ -213,6 +217,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:26:00Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -384,6 +400,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/06_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/07_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/07_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -624,6 +655,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -634,7 +669,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:26:00Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:28:01.898387Z"
   }
 }

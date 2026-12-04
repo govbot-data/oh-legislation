@@ -38,6 +38,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2903.01, 2929.03, 2929.04, and 2941.14 of the Revised Code to enact the Larry Henderson Jr. Act to specify that the penalty for aggravated murder for an adult offender is death or life without the possibility of parole if the victim is a peace officer, corrections officer, prosecutor, first responder, or military member."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.01, 2929.03, 2929.04, and 2941.14 of the Revised Code to enact the Larry Henderson Jr. Act to specify that the penalty for aggravated murder for an adult offender is death or life without the possibility of parole if the victim is a peace officer, corrections officer, prosecutor, first responder, or military member."
     }
   ],
   "other_identifiers": [
@@ -160,6 +164,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -665,6 +681,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb372/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb372/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -815,6 +846,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb372/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb372/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -825,7 +860,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:25:59Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:27:24.990027Z"
   }
 }

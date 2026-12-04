@@ -40,6 +40,10 @@
     {
       "note": "long title",
       "title": "To amend section 2921.04 and to enact section 2921.06 of the Revised Code to create the offense of jury tampering and to include a public servant in the offense of intimidation of an attorney, victim, witness, or public servant in a criminal case."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 2921.04 and to enact section 2921.06 of the Revised Code to create the offense of jury tampering and to include a public servant in the offense of intimidation of an attorney, victim, witness, or public servant in a criminal case."
     }
   ],
   "other_identifiers": [
@@ -339,6 +343,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb478/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb478/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -457,6 +476,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb478",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb478/",
       "note": ""
     },
     {

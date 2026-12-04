@@ -37,6 +37,10 @@
     {
       "note": "long title",
       "title": "To amend section 718.04 and to enact section 718.041 of the Revised Code to require voter approval to reduce or repeal a municipal income tax reciprocity credit, to allow a voter initiative to enact or increase such a credit, and to require the Department of Taxation to conduct a study of municipal income taxation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 718.04 and to enact section 718.041 of the Revised Code to require voter approval to reduce or repeal a municipal income tax reciprocity credit, to allow a voter initiative to enact or increase such a credit, and to require the Department of Taxation to conduct a study of municipal income taxation."
     }
   ],
   "other_identifiers": [
@@ -147,6 +151,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-02T00:05:44Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:27Z"
       }
     },
     {
@@ -400,6 +416,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -561,6 +592,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb503/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -571,7 +606,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:26:00Z",
+    "logs_latest_update": "2026-12-04T06:47:27Z",
     "text_extraction_latest_update": "2026-12-03T05:27:27.580081Z"
   }
 }

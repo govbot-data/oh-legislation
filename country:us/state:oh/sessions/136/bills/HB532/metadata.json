@@ -37,6 +37,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2151.27, 2151.31, 2151.419, 2152.72, 3109.58, and 3109.68 and to enact section 2151.032 of the Revised Code to require a public children services agency to take immediate custody of specified children who cannot be released to a parent, guardian, or custodian and to clarify that a child who is granted permission to engage in independent activities is not considered to be an abused or neglected child."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2151.27, 2151.31, 2151.419, 2152.72, 3109.58, and 3109.68 and to enact section 2151.032 of the Revised Code to require a public children services agency to take immediate custody of specified children who cannot be released to a parent, guardian, or custodian and to clarify that a child who is granted permission to engage in independent activities is not considered to be an abused or neglected child."
     }
   ],
   "other_identifiers": [
@@ -131,6 +135,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     },
     {
@@ -408,6 +424,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb532/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb532/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -558,6 +589,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb532/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb532/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -568,7 +603,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:26:00Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:28:34.996705Z"
   }
 }

@@ -40,6 +40,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4905.23 and 4929.02 and to enact sections 4905.231, 4905.24, 4905.25, 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, 4929.59, and 4929.60 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers and regarding settlements to close base load electric generating facilities located in Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4905.23 and 4929.02 and to enact sections 4905.231, 4905.24, 4905.25, 4929.51, 4929.52, 4929.53, 4929.55, 4929.57, 4929.59, and 4929.60 of the Revised Code to allow for competitive retail natural gas service suppliers to offer carbon offsets to customers and regarding settlements to close base load electric generating facilities located in Ohio."
     }
   ],
   "other_identifiers": [
@@ -146,6 +150,46 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Energy Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Energy Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -338,6 +382,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/06_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -481,6 +540,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb151/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -491,7 +554,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:25:59Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:28:21.461669Z"
   }
 }

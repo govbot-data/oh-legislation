@@ -41,6 +41,10 @@
     {
       "note": "long title",
       "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
     }
   ],
   "other_identifiers": [
@@ -138,6 +142,18 @@
       }
     },
     {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
       "description": "Reported - Amended",
       "date": "2026-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -163,6 +179,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:26:00Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
       }
     }
   ],
@@ -247,6 +275,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/05_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/06_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -402,6 +445,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -412,7 +459,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:26:00Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-12-03T05:27:20.332758Z"
   }
 }

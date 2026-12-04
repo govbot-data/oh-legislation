@@ -65,6 +65,34 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:22Z"
       }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Education Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Education Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -271,6 +299,17 @@
   ],
   "documents": [
     {
+      "note": "Analysis: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29325",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Analysis: As Reported By House Committee",
       "links": [
         {
@@ -353,7 +392,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-04T06:47:28Z",
     "text_extraction_latest_update": "2026-07-21T19:58:26.694092Z"
   }
 }

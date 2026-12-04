@@ -69,6 +69,18 @@
       "_processing": {
         "log_file_created": "2026-12-02T00:05:44Z"
       }
+    },
+    {
+      "description": "Adopted",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -157,7 +169,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-02T00:05:44Z",
+    "logs_latest_update": "2026-12-04T06:47:27Z",
     "text_extraction_latest_update": "2026-12-02T00:06:52.717289Z"
   }
 }

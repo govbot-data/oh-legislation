@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To enact section 3798.05 of the Revised Code to require the sharing of information regarding parent and guardian access to minors' medical records."
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 3798.05 of the Revised Code to require the sharing of information regarding parent and guardian access to minors' medical records."
     }
   ],
   "other_identifiers": [
@@ -130,6 +134,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:27Z"
       }
     },
     {
@@ -575,6 +591,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb162/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb162/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -729,6 +760,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb162/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb162/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -739,7 +774,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:25:59Z",
+    "logs_latest_update": "2026-12-04T06:47:27Z",
     "text_extraction_latest_update": "2026-12-03T05:28:39.826690Z"
   }
 }
