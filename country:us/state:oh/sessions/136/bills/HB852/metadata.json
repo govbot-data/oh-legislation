@@ -45,6 +45,10 @@
     {
       "note": "long title",
       "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.77 and 737.15 and to enact sections 121.032, 505.496, and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program and to regulate the appointment of administrative department heads."
     }
   ],
   "other_identifiers": [
@@ -267,6 +271,21 @@
       "classification": ""
     },
     {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "As Concurred by the House",
       "links": [
         {
@@ -424,6 +443,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/",
       "note": ""
     },
     {
