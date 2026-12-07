@@ -6,7 +6,9 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Finance and Appropriations"
+  ],
   "abstracts": [
     {
       "note": "long title",
