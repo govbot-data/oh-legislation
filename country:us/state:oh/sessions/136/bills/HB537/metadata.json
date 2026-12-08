@@ -144,6 +144,10 @@
       "note": "Fiscal Notes: As Pending in House Committee",
       "links": [
         {
+          "url": "https://www.legislature.ohio.gov//download?key=29360",
+          "media_type": "application/pdf"
+        },
+        {
           "url": "https://www.legislature.ohio.gov//download?key=27457",
           "media_type": "application/pdf"
         }
@@ -154,6 +158,10 @@
     {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29361",
+          "media_type": "application/pdf"
+        },
         {
           "url": "https://www.legislature.ohio.gov//download?key=27191",
           "media_type": "application/pdf"

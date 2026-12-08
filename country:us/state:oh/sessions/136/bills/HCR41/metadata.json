@@ -19,6 +19,10 @@
     {
       "note": "long title",
       "title": "To encourage the Governor and various public entities to recognize Workers Memorial Day."
+    },
+    {
+      "note": "long title",
+      "title": "To encourage the Governor and various public entities to recognize Workers Memorial Day."
     }
   ],
   "other_identifiers": [
@@ -73,6 +77,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Commerce and Labor Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr41/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr41/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -80,6 +99,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr41",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr41/",
       "note": ""
     },
     {

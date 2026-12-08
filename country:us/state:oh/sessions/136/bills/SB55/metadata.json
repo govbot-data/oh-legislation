@@ -351,6 +351,17 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: As Pending in House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29352",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By Senate",
       "links": [
         {
@@ -388,6 +399,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24883",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Additional Documents: Sub Bill Comparative Synopsis",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29353",
           "media_type": "application/pdf"
         }
       ],
