@@ -27,6 +27,10 @@
     {
       "note": "long title",
       "title": "To enact section 5.213 of the Revised Code to designate February 20th as \"Black Ohioan Civil War Medal of Honor Recipient Day.\""
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 5.213 of the Revised Code to designate February 20th as \"Black Ohioan Civil War Medal of Honor Recipient Day.\""
     }
   ],
   "other_identifiers": [
@@ -121,6 +125,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Veterans and Military Development Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Veterans and Military Development Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:13:52Z"
       }
     }
   ],
@@ -364,6 +384,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Veterans and Military Development Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb253/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb253/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -484,6 +519,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb253/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb253/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -494,7 +533,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-09T20:13:52Z",
     "text_extraction_latest_update": "2026-07-21T20:50:15.627503Z"
   }
 }

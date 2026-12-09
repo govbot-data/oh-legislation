@@ -49,6 +49,22 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
       }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Commerce and Labor Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Commerce and Labor Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-09T20:13:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -118,7 +134,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-09T20:13:52Z",
     "text_extraction_latest_update": "2026-07-21T21:37:24.811937Z"
   }
 }
